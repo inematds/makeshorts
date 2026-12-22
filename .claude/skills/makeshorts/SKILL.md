@@ -53,7 +53,7 @@ Descubra o modo pelo pedido; se não der, pergunte em texto livre (nunca menu).
      **`heygen-cli`**. **Confirme o custo com o usuário antes de renderizar.**
    Legendas precisam de transcrição com tempo por palavra:
    `python3 $MS/scripts/transcreve.py --in <ws>/voz/narracao.wav --outdir <ws>/transcricao`
-   (backend em `MS_TRANSCRICAO`: `inemavox` local, `groq`, `openai`).
+   (backend em `MS_TRANSCRICAO`: `inemavox` = quem o painel escolher, com reserva, `groq`, `openai`).
    **Sempre** normalize as palavras antes de queimar a legenda (ordena, sem duração ≤ 0) e gere o SRT de 1–3 palavras:
    `python3 $MS/.claude/skills/makeshorts/scripts/legendas_palavras.py <ws>/transcricao/transcript.json --out <ws>/edicao/legendas.json --srt <ws>/edicao/legendas.srt`
    O backend `inemavox` grava o tempo por palavra desde 02/10/2026 (`transcrever_v1.py --words`, local na GPU);

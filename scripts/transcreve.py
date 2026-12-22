@@ -4,7 +4,7 @@
   python3 scripts/transcreve.py --in narracao.wav --outdir ws/transcricao [--backend groq]
 
 Backends:
-  inemavox  Whisper large-v3 local (GPU)     — padrão na máquina INEMA
+  inemavox  quem o painel escolher (INEMA_TRANSCRICAO_*; hoje Whisper local, com reserva) — padrão na máquina INEMA
   groq      Whisper na Groq (pago, barato)   — exige GROQ_API_KEY — recomendado para VPS
   openai    Whisper da OpenAI (pago)         — exige OPENAI_API_KEY
 Saída: <outdir>/transcript.json (segmentos + palavras quando o backend fornece) e transcript.txt
@@ -47,7 +47,7 @@ def main():
         vox = Path(c.get("INEMAVOX_DIR", "~/projetos/inemavox")).expanduser()
         py = vox / "venv/bin/python"
         subprocess.run([str(py if py.exists() else "python3"), "transcrever_v1.py", "--in", str(ent),
-                        "--outdir", str(out), "--whisper-model", "large-v3", "--words"], cwd=vox, check=True)
+                        "--outdir", str(out), "--words"], cwd=vox, check=True)
         print(f"OK transcrição (inemavox) → {out}")
         return
 

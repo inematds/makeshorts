@@ -208,7 +208,7 @@ A VPS has no GPU and no inemavox. **No code changes — only the `.env`:**
 | Stage | GPU machine | VPS | Where to change |
 |---|---|---|---|
 | Voice | `MS_VOZ=inemavox` | `MS_VOZ=edge` (free) · `openai` · `elevenlabs` | `.env` → `MS_VOZ` + key |
-| Transcription | `MS_TRANSCRICAO=inemavox` | `MS_TRANSCRICAO=groq` · `openai` | `.env` → `MS_TRANSCRICAO` + key |
+| Transcription | `MS_TRANSCRICAO=inemavox` (engine and fallback from the panel, `INEMA_TRANSCRICAO_*`) | `MS_TRANSCRICAO=groq` · `openai` | `.env` → `MS_TRANSCRICAO` + key |
 | Image | `MS_IMAGEM=flux-local` | `MS_IMAGEM=nenhuma` (real b-roll) | `.env` → `MS_IMAGEM` |
 | Avatar | HeyGen | HeyGen | `MS_AVATAR=heygen` + `HEYGEN_API_KEY` |
 | Editing / QA | HyperFrames + ffmpeg | same (CPU) | — |
