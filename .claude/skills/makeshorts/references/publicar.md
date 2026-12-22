@@ -6,7 +6,7 @@
 - **Palavra-chave do tema na 1ª linha** (a mesma dita até 5 s e escrita na tela): Instagram e TikTok indexam
   legenda, fala e texto na tela, e o Mosseri diz que palavra-chave na legenda pesa mais que hashtag.
 - 1–2 linhas de contexto + **um CTA**: `Manda pra quem paga por isso` (envios são o sinal mais forte no
-  Instagram), `link na bio`, ou `Comenta "IA"…` **só se o funil de DM estiver ligado**.
+  Instagram) ou uma pergunta de verdade + `grátis no inema.club` (D20: nunca pedir palavra nem link).
 - **Não colar link** na legenda do Reels (não é clicável); o link vai pela DM (`funil-dm.md`) ou bio.
 
 ## Hashtags

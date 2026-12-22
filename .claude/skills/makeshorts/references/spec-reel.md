@@ -51,7 +51,7 @@ No lote, `scripts/qa_lote.py` **avisa** vídeos com o mesmo quadro 0 (capa repet
 - **Uma promessa por reel.** Tema com 9 partes = série de 9 reels.
 - **Mudança de conteúdo a cada 2–4 s** — corte, troca de cena, destaque, zoom com propósito. Brilho, estrela ou palavra colorida não contam. Efeito (flash, SFX) só com função narrativa, não em toda troca.
 - **Voz humana ou do Nei.** Nunca voz estrangeira falando PT.
-- **CTA único** por plataforma: Instagram "manda pra quem paga por isso" / "comente PALAVRA" (com o funil ligado); TikTok e Shorts "link na bio". O CTA do INEMA.CLUB conta como esse único CTA — não empilhar dois.
+- **CTA único** por plataforma: uma pergunta de verdade + "grátis no inema.club, direto na internet" (D20; nunca pedir palavra nem link), ou, no Instagram, "manda pra quem paga por isso". O CTA do INEMA.CLUB conta como esse único CTA — não empilhar dois.
 - **Datas e afirmações:** "2027" em vídeo de 2026 é projeção — dizer que é. Toda afirmação e número com fonte registrada.
 - **3 ganchos escritos** por reel; variantes renderizadas só depois do formato aprovado.
 

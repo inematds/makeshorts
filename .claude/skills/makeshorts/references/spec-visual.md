@@ -72,7 +72,7 @@ O Nei achou "irreal, exagerado" o lote com cena de IA impossível em cima e avat
 
 ## CTA final
 - Rosto visível no CTA (não cartela preta sozinha), com a ação escrita grande:
-  **"manda pra quem…"**, **"link na bio"** ou **COMENTE "IA"** (só com o funil ligado).
+  **"manda pra quem…"** ou a pergunta do vídeo + **"grátis no inema.club"** (D20: nunca pedir palavra nem link).
 - Cartela inema.club de até 3 s depois do CTA falado é aceita (padrão do promoavatar3).
 
 ## Pedidos de ajuste que funcionam

@@ -1,5 +1,7 @@
 # Funil "comente PALAVRA" → DM automática
 
+> **Guardado (22/12/2026).** A regra de chamada do INEMA (D20, 12/11/2026) proíbe pedir palavra ou link. Usar só quando o Nei pedir este funil.
+
 View sem destino não vira nada. O funil transforma quem comentou em lead, e ainda turbina o post:
 cada comentário é sinal de engajamento que empurra o alcance.
 

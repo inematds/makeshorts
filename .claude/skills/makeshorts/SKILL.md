@@ -3,8 +3,7 @@ name: makeshorts
 description: >-
   Fábrica de SHORTS ponta a ponta (Reels/TikTok/YouTube Shorts/Kwai): tema → 3 roteiros com gancho +
   gancho secundário → mídia (gravação humana, voz local ou avatar HeyGen) → b-roll real do site/GitHub →
-  edição vertical 1080x1920 → portão de QA → legenda/hashtags → agendamento no Metricool → funil
-  "comente PALAVRA" → DM. Gatilho: "/makeshorts", "faz um short sobre X", "fábrica de shorts",
+  edição vertical 1080x1920 → portão de QA → legenda/hashtags → agendamento no Metricool. Gatilho: "/makeshorts", "faz um short sobre X", "fábrica de shorts",
   "lote de shorts da semana", "publica esse short". Orquestra skills existentes, não substitui.
 ---
 
@@ -59,9 +58,9 @@ Descubra o modo pelo pedido; se não der, pergunte em texto livre (nunca menu).
    O backend `inemavox` grava o tempo por palavra desde 02/10/2026 (`transcrever_v1.py --words`, local na GPU);
    transcrição antiga, só com frases, o script recusa com mensagem clara. Groq/OpenAI só com autorização.
 3. **B-roll real** — enquanto a voz/avatar renderiza: capture o site e o GitHub do tema com rolagem
-   suave (skills **`agent-browser`** / **`website-intelligence`**), demos/GIFs oficiais e a página do curso no
+   suave (skill **`agent-browser`**; a `website-intelligence` fica na biblioteca, `~/projetos/skills-reserva/.claude/skills/website-intelligence/SKILL.md`), demos/GIFs oficiais e a página do curso no
    inema.club. Mostrar a ferramenta funcionando vence card de texto. **Pelo menos 1 em cada 3 visuais é real.**
-   Imagem gerada só para ilustrar (flux2-klein local, seed por alvo): **cena cotidiana crível, no mesmo mundo do
+   Imagem gerada só para ilustrar (Codex image_gen; outro gerador só pelo painel ou a pedido): **cena cotidiana crível, no mesmo mundo do
    avatar** — nada de cena impossível nem notícia/entrevista simulada (`spec-visual.md`).
 4. **Edição** — vertical 1080x1920 seguindo `spec-reel.md` + `spec-visual.md`. Motores, em ordem:
    - **avatar do Nei (HeyGen) → `~/projetos/explicavideos` 9:16** com `"reel_profile"` na config (2.4.3+):
@@ -91,8 +90,8 @@ Descubra o modo pelo pedido; se não der, pergunte em texto livre (nunca menu).
    **Protótipo:** 1 reel aprovado pelo Nei antes de lote, publicação ou envio.
 6. **Publicar** — `references/publicar.md`: legenda, ≤ 5 hashtags específicas, rótulo de IA quando
    houver avatar/voz sintética, agendamento via Metricool MCP.
-7. **Funil** — o CTA "comente PALAVRA" só converte se a automação de DM estiver ligada
-   (`references/funil-dm.md`). **Em 01/10/2026 não está**: use "manda pra quem…" ou "link na bio".
+7. **CTA** — uma pergunta de verdade sobre o tema + "grátis no inema.club, direto na internet" (inema-design D20,
+   12/11/2026). Nunca pedir palavra nem link. O funil de DM (`references/funil-dm.md`) só quando o Nei pedir.
 8. **Medir** — skip rate (Reels), viewed vs swiped away (Shorts), % assistido e envios; 2 ganchos do mesmo
    roteiro via Trial Reels (`publicar.md`). Registre uma linha por short em
    `~/projetos/output/makeshorts/metricas.md` (modelo em `references/metricas-modelo.md`).
